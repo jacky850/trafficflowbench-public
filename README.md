@@ -344,6 +344,9 @@ Ten directional corridors, `D7_I10`, `D7_I210`, `D7_I405`, `D12_I5` and
 detectors, ramp flows, link geometry, fundamental-diagram parameters, paths and
 an OD prior.
 
+Real longitude and latitude for every released link and detector, with the
+real detector station IDs, are in [`network_geometry/`](network_geometry/).
+
 `train` is the only split that ships the unmasked observation layer, so it is the
 only split you can score yourself on. Recover the answer for a blanked cell by
 joining `mainline_states_masked` to `mainline_states`.
